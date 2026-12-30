@@ -2,11 +2,11 @@
 
 ![Un perro color miel se asoma por el pretil y ladea la cabeza](portada.jpg)
 
-Eres un perro. Cuidas tu cuadra desde la azotea, en Guadalajara, la última semana de diciembre. Disparas ladridos. Todo está contado con la seriedad de una película de guerra.
+Eres un perro. Cuidas tu cuadra desde la azotea, en Guadalajara: la última semana de diciembre y todo el año que sigue. Disparas ladridos. Todo está contado con la seriedad de una película de guerra.
 
-En primera persona, para una persona, en español y en inglés.
+En primera persona, para una persona y con un modo para dos en la misma computadora, en español y en inglés.
 
-*It means rooftop dog. You are a dog. You guard your block from the rooftop, in Guadalajara, during the last week of December. You fire barks. It's all told with the gravity of a war movie. First person, single player, in English and Spanish.*
+*It means rooftop dog. You are a dog. You guard your block from the rooftop, in Guadalajara: the last week of December and the whole year after. You fire barks. It's all told with the gravity of a war movie. First person, single player with a two-player mode on one computer, in English and Spanish.*
 
 **[perro-de-azotea.pages.dev](https://perro-de-azotea.pages.dev)** · *[in English](https://perro-de-azotea.pages.dev/en/)*
 
